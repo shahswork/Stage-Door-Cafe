@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact The Stage Door Cafe in Temple Bar, Dublin. Get in touch for reservations, catering, or any questions. Visit us at Essex Street East, Dublin 2.">
+    <meta name="keywords" content="contact Stage Door Cafe, Temple Bar cafe contact, Dublin cafe reservations, cafe catering Dublin, contact Temple Bar restaurant">
+    <title>Contact Us - The Stage Door Cafe | Get in Touch</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="canonical" href="https://www.stagedoorcafe.ie/contact.html">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <h1>The Stage Door Cafe</h1>
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="location.html">Location</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>Have a question, feedback, or special request? We're here to help! Feel free to reach out using any of the methods below, or visit us in person at our Temple Bar location.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-text">
+                                <h3>Address</h3>
+                                <p>Apartment 3, 11 Essex Street East<br>
+                                Temple Bar, Dublin 2<br>
+                                Ireland</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-text">
+                                <h3>Phone</h3>
+                                <p><a href="tel:+353-1-XXX-XXXX">+353 1 XXX XXXX</a></p>
+                                <p class="small-text">Call us during opening hours</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-text">
+                                <h3>Email</h3>
+                                <p><a href="/cdn-cgi/l/email-protection#a0c9cec6cfe0d3d4c1c7c5c4cfcfd2c3c1c6c58ec9c5"><span class="__cf_email__" data-cfemail="ee87808881ae9d9a8f898b8a81819c8d8f888bc0878b">[email&#160;protected]</span></a></p>
+                                <p class="small-text">We'll respond within 24 hours</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">🕐</div>
+                            <div class="contact-text">
+                                <h3>Opening Hours</h3>
+                                <p><strong>Sunday - Friday:</strong> 6:00 AM - 3:00 PM<br>
+                                <strong>Saturday:</strong> 6:00 AM - 8:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h3>Follow Us</h3>
+                        <p>Stay updated with our latest news, specials, and menu additions</p>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon" aria-label="Facebook">Facebook</a>
+                            <a href="#" class="social-icon" aria-label="Instagram">Instagram</a>
+                            <a href="#" class="social-icon" aria-label="Twitter">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h2>Send Us a Message</h2>
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name">Name <span class="required">*</span></label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                name="name" 
+                                required 
+                                placeholder="Your full name"
+                                aria-required="true">
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email <span class="required">*</span></label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                required 
+                                placeholder="your.email@example.com"
+                                aria-required="true">
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input 
+                                type="tel" 
+                                id="phone" 
+                                name="phone" 
+                                placeholder="+353 1 XXX XXXX">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject <span class="required">*</span></label>
+                            <select id="subject" name="subject" required aria-required="true">
+                                <option value="">Please select...</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="reservation">Reservation</option>
+                                <option value="catering">Catering Request</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="complaint">Complaint</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="error-message" id="subjectError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message <span class="required">*</span></label>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                rows="6" 
+                                required 
+                                placeholder="Tell us how we can help you..."
+                                aria-required="true"></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </div>
+
+                        <div class="form-success" id="formSuccess" style="display: none;">
+                            <p>✓ Thank you for your message! We'll get back to you soon.</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Do you take reservations?</h3>
+                    <p>We operate on a first-come, first-served basis for most seating. However, for groups of 6 or more, please contact us in advance and we'll do our best to accommodate you.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you offer catering services?</h3>
+                    <p>Yes! We offer catering for corporate events, parties, and special occasions. Please contact us with your requirements and we'll create a custom menu for your event.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Are you wheelchair accessible?</h3>
+                    <p>Yes, our cafe is wheelchair accessible with step-free entry and accessible facilities.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you accommodate dietary restrictions?</h3>
+                    <p>Absolutely! We can accommodate vegetarian, vegan, gluten-free, and other dietary requirements. Please inform our staff about any allergies or restrictions when ordering.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Is there WiFi available?</h3>
+                    <p>Yes, we offer free WiFi for all customers. Ask our staff for the password when you visit.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I host a private event?</h3>
+                    <p>We have limited options for private events depending on the date and time. Please contact us to discuss your specific needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Visit Us in Temple Bar</h2>
+            <p>Come experience our hospitality in person</p>
+            <a href="location.html" class="btn btn-primary">Get Directions</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>The Stage Door Cafe</h3>
+                    <p>Your cozy cafe in Temple Bar serving breakfast, brunch, and artisan coffee since [year].</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="location.html">Location</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Opening Hours</h4>
+                    <ul class="hours-list">
+                        <li>Sun - Fri: 6:00 AM - 3:00 PM</li>
+                        <li>Sat: 6:00 AM - 8:00 PM</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Location</h4>
+                    <p>Apartment 3, 11 Essex Street East<br>
+                    Temple Bar, Dublin 2<br>
+                    Ireland</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 The Stage Door Cafe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="script.js"></script>
+</body>
+</html>
